@@ -1,0 +1,21 @@
+DATA_DIR = "data"
+NOISE_MODEL_PATH = DATA_DIR + "/noise_model_ibm_brisbane.pkl"
+CIFAR_10 = "CIFAR_10"
+MNIST_784 = "mnist_784"
+FASHION_MNIST = "Fashion-MNIST"
+CIFAR_10_DIM = 32
+MNIST_784_DIM = 28
+FASHION_MNIST_DIM = 28
+NUM_QUBITS = 9
+DATASETS = [CIFAR_10, MNIST_784, FASHION_MNIST]
+NUM_SUBSAMPLES = 1000
+SUBSAMPLE_INDICES_FILE = 'subsample_indices.npz'
+# Classifier
+NUM_CLASSIFIER_LAYERS = NUM_QUBITS
+max_dataset_length = 400
+COBYLA_MAX_ITER = 200
+N_COMPONENTS = 2 ** NUM_QUBITS
+RANDOM_STATE = 42
+test_classes = [0, 1]
+activation = "identity"
+target_qubit_index = NUM_QUBITS - 1
